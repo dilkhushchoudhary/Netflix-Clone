@@ -1,0 +1,354 @@
+* {
+    margin: 0px;
+    padding: 0px;
+}
+body{
+    background-color: black;
+    overflow-x: hidden;
+}
+.main {
+    background-image: url("images/bg.jpg");
+    height: 80vh;
+    position: relative;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center center;
+ 
+}
+
+.main .box {
+    height: 80vh;
+    width: 100%;
+    position: absolute;
+    top: 0;
+    background-color: black;
+    opacity: 0.5;
+    z-index: 1;
+}
+
+nav {
+    max-width: 80vw;
+    display: flex;
+    position: relative;
+    margin: auto;
+    top: 10px;
+    justify-content: space-between;
+    z-index: 4;
+    height: 66px;
+    align-items: center;
+    
+}
+nav div{
+    display: flex;
+    align-items:center;
+}
+nav span img {
+    width: 150px;
+}
+
+nav button {
+    font-size: 15px;
+    margin: 5px;
+    padding : 8px 15px; 
+    border : 0.5px solid black;
+    border-radius : 5px;
+    color : white;
+    font-weight: 540;
+}
+.lang img{
+    width : 15px;
+    height : 15px;
+    color: white;
+ 
+}
+.lang {
+    padding : 5px 19px; 
+    display: flex;
+    align-items: center;
+    gap : 6px;
+   background-color: transparent;
+}
+.signin{
+    background-color: red;
+}
+.text1 {
+    margin-top: 20px;
+    color: white;
+    height : 400px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    gap: 8px;
+    margin-bottom: -40px;
+    z-index: 4;
+    
+}
+.text1 :nth-child(1){
+    font-weight: 700;
+    font-size: 50px;
+}
+.text1 :nth-child(2){
+    font-weight: 700;
+    font-size: 50px;
+}
+.text1 :nth-child(3){
+    font-weight: 300;
+    font-size: 20px;
+}
+.text2 {
+    color: white;
+    height : 5%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    gap: 8px;
+    z-index: 4;
+    
+}
+.text2 :nth-child(1){
+    font-weight: 300;
+    font-size: 18px;
+    margin-bottom: 5px;
+}
+
+.text2 input{
+    color: white;
+    width: 330px;
+    border: 1px solid #777;
+    border-radius: 15px;
+    background: transparent;
+    height: 50px;
+    padding-left: 15px;
+    font-size: 18px;
+}
+
+.text2 button{  
+    border: 1px solid #777;
+    width: 200px;
+    background-color: red;
+    color: white;
+    border-radius: 25px;
+    height: 50px;
+    padding-left: 10px;
+    font-weight: 560;
+    font-size: 25px;
+}
+.main::before {
+    content: "";
+    position: absolute;
+
+    width: 120%;
+    height: 100px;
+
+    border-top: 3px solid #e50914;
+    border-radius: 50%;
+
+    top: 680px;
+    left: -10%;
+
+    z-index: 3;
+}
+
+.main::after {
+    content: "";
+    position: absolute;
+
+    width: 120%;
+    height: 100px;
+
+    border-radius: 50%;
+
+    top: 675px;
+    left: -10%;
+
+    background: radial-gradient(
+        ellipse at center 20%,
+        rgba(30, 40, 100, 0.8),
+        transparent 65%
+    );
+
+    filter: blur(18px);
+
+    z-index: 2;
+}
+.trending{
+    padding-left: 160px;
+    position: absolute;
+    top : 780px;
+}
+.trending h1{
+    font-family: "Netflix Sans", "Helvetica Neue", "Segoe UI", Roboto, Ubuntu, sans-seri;
+    font-size: 24px;
+    font-weight: 500;
+    color: white;
+    height: 50px;
+}
+.cards{
+    display: flex;
+    gap : 30px;
+    overflow: hidden;
+}
+.card{
+    position : relative;
+    height: 260px;
+    min-width: 190px;
+}
+.card img{
+    object-fit: cover;
+    height: 100%;
+    width: 100%;
+    border-radius: 5%;
+}
+.rightbutton{
+    position: absolute;
+    right: 0;
+    top: 50%;
+    height: 125px;
+    width: 45px;
+    border: none;
+    border-radius: 10px;
+    color : white;
+    font-size: 45px;
+    transform: translateY(-20%);
+    background: rgba(50, 50, 50, 0.8);
+}
+.more{
+    padding-left: 160px;
+    position: absolute;
+    top : 1200px;
+}
+.more h1{
+    font-family: "Netflix Sans", "Helvetica Neue", "Segoe UI", Roboto, Ubuntu, sans-seri;
+    font-size: 20px;
+    color: white;
+    height: 50px;
+}
+.more-cards{
+    display: flex;
+    gap : 30px;
+    overflow: hidden;
+
+}
+.more-card{
+    position: relative;
+    border-radius: 5%;
+    height: 300px;
+    width: 300px;
+      background: linear-gradient(
+        180deg,
+        #2d3169 0%,
+        #1d172e 100%
+    );
+}
+.more-card h2{
+    font-family: "Netflix Sans", "Helvetica Neue", "Segoe UI", Roboto, Ubuntu, sans-serif;
+    font-weight: 500;
+    font-size: 24px;
+    color: white;
+    padding: 20px;
+
+}
+
+.more-card span{
+    font-family: "Netflix Sans", "Helvetica Neue", "Segoe UI", Roboto, Ubuntu, sans-serif;
+    font-weight: 400;
+    font-size: 16px;
+    display: flex;
+    flex-direction: column;
+    color: white;
+    padding-left: 20px;
+}
+.more-card img{
+    position: absolute;
+    right: 20px;
+    bottom: 20px;
+    height: 70px;
+    width: 70px;
+}
+.faq{
+    padding-left: 160px;
+    position: absolute;
+    top : 1630px;
+}
+.faq h1{
+    font-family: "Netflix Sans", "Helvetica Neue", "Segoe UI", Roboto, Ubuntu, sans-serif;
+    font-weight: 500;
+    font-size: 24px;
+    color: white;
+}
+.faq .questions{
+    
+    margin-top: 20px;
+    display: flex;
+    gap: 10px;
+    flex-direction: column;
+    color: white;
+}
+.faq .questions div{
+    padding: 30px ;
+    font-family: "Netflix Sans", "Helvetica Neue", "Segoe UI", Roboto, Ubuntu, sans-serif;
+    height: 30px;
+    width: 1290px;
+    font-weight: 400;
+    font-size : 24px;
+    background-color: #2d2d2d;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.faq .questions svg{
+   height: 60px;
+   width: 60px;
+}
+.ques{
+    position: absolute;
+    top: 2360px;
+    padding-left: 160px;
+    font-family: "Netflix Sans", "Helvetica Neue", "Segoe UI", Roboto, Ubuntu, sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    color: white;
+}
+.info{
+    gap: 60px;
+    padding-left: 160px;
+    position : absolute;
+    top: 2450px;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+}
+a{
+    color: #9caba8;
+}
+.info div{
+    gap: 20px;
+    font-family: "Netflix Sans", "Helvetica Neue", "Segoe UI", Roboto, Ubuntu, sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    display: flex;
+    flex-direction: column;
+}
+.lastname{
+    height: 150px;
+    position : absolute;
+    top: 2610px;
+    padding-left: 160px;
+    font-family: "Netflix Sans", "Helvetica Neue", "Segoe UI", Roboto, Ubuntu, sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    color: white;
+}
+.lastname2{
+    height: 150px;
+    position : absolute;
+    top: 2670px;
+    padding-left: 160px;
+    font-family: "Netflix Sans", "Helvetica Neue", "Segoe UI", Roboto, Ubuntu, sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    color: #696973;
+}
